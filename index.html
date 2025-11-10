@@ -1,0 +1,1699 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Psicología del Color - SENATI</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'senati-blue': '#1e3a8a',
+                        'senati-light': '#3b82f6',
+                        'senati-dark': '#1e40af'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .content-section {
+            display: none;
+        }
+        .content-section.active {
+            display: block;
+        }
+        .nav-item.active {
+            background-color: #1e3a8a;
+            color: white;
+        }
+        body {
+            font-family: 'Georgia', serif;
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+        }
+        .color-circle {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: inline-block;
+            margin-right: 10px;
+            border: 2px solid #fff;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 dark:bg-gray-900">
+    <!-- Dark mode detection -->
+    <script>
+        if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+            document.documentElement.classList.add('dark');
+        }
+        window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', event => {
+            if (event.matches) {
+                document.documentElement.classList.add('dark');
+            } else {
+                document.documentElement.classList.remove('dark');
+            }
+        });
+    </script>
+
+    <!-- Header -->
+    <header class="gradient-bg text-white shadow-lg">
+        <div class="container mx-auto px-4 py-6">
+            <div class="flex flex-col md:flex-row items-center justify-between">
+                <div class="flex items-center mb-4 md:mb-0">
+                    <div class="bg-white p-3 rounded-lg mr-4">
+                        <img src="https://pfst.cf2.poecdn.net/base/image/93f1278ea6fcca3c0484d8045dcde6df7f169b43996b62509eac561deb39e5e0?w=3840&h=2160" 
+                             alt="Logo SENATI" class="h-12 w-auto">
+                    </div>
+                    <div>
+                        <h1 class="text-2xl md:text-3xl font-bold">Psicología del Color</h1>
+                        <p class="text-blue-200">Diseño Gráfico Digital - SENATI</p>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-4 text-center">
+                <p class="text-lg font-medium text-blue-100">"Los colores hablan un lenguaje universal que trasciende las palabras y llega directamente a las emociones"</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="bg-white dark:bg-gray-800 shadow-md sticky top-0 z-40">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-wrap justify-center md:justify-start space-x-1 md:space-x-2">
+                <button onclick="showSection('inicio')" class="nav-item px-4 py-3 text-sm md:text-base font-medium text-gray-700 dark:text-gray-300 hover:bg-senati-blue hover:text-white transition-colors duration-200 active">Inicio</button>
+                <button onclick="showSection('tema1')" class="nav-item px-4 py-3 text-sm md:text-base font-medium text-gray-700 dark:text-gray-300 hover:bg-senati-blue hover:text-white transition-colors duration-200">Tema 1</button>
+                <button onclick="showSection('tema2')" class="nav-item px-4 py-3 text-sm md:text-base font-medium text-gray-700 dark:text-gray-300 hover:bg-senati-blue hover:text-white transition-colors duration-200">Tema 2</button>
+                <button onclick="showSection('tema3')" class="nav-item px-4 py-3 text-sm md:text-base font-medium text-gray-700 dark:text-gray-300 hover:bg-senati-blue hover:text-white transition-colors duration-200">Tema 3</button>
+                <button onclick="showSection('examen')" class="nav-item px-4 py-3 text-sm md:text-base font-medium text-gray-700 dark:text-gray-300 hover:bg-senati-blue hover:text-white transition-colors duration-200">Examen</button>
+                <button onclick="showSection('casos')" class="nav-item px-4 py-3 text-sm md:text-base font-medium text-gray-700 dark:text-gray-300 hover:bg-senati-blue hover:text-white transition-colors duration-200">Casos Prácticos</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-4 py-8">
+        <!-- Inicio -->
+        <section id="inicio" class="content-section active">
+            <div class="bg-white dark:bg-gray-800 rounded-lg shadow-lg p-8">
+                <h2 class="text-3xl font-bold text-senati-blue dark:text-blue-400 mb-6">Bienvenido al Curso de Psicología del Color</h2>
+                
+                <div class="grid md:grid-cols-2 gap-8 mb-8">
+                    <div class="bg-blue-50 dark:bg-blue-900/20 p-6 rounded-lg">
+                        <h3 class="text-xl font-semibold text-senati-blue dark:text-blue-400 mb-4">Objetivos del Curso</h3>
+                        <ul class="space-y-2 text-gray-700 dark:text-gray-300">
+                            <li>• Comprender la influencia psicológica de los colores</li>
+                            <li>• Analizar el simbolismo cultural de los colores</li>
+                            <li>• Aplicar teorías del color en proyectos de diseño</li>
+                            <li>• Desarrollar paletas cromáticas efectivas</li>
+                            <li>• Crear estrategias de comunicación visual mediante color</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="bg-gray-50 dark:bg-gray-700/20 p-6 rounded-lg">
+                        <h3 class="text-xl font-semibold text-senati-blue dark:text-blue-400 mb-4">Estructura del Curso</h3>
+                        <ul class="space-y-2 text-gray-700 dark:text-gray-300">
+                            <li>• <strong>Tema 1:</strong> Fundamentos de la psicología del color</li>
+                            <li>• <strong>Tema 2:</strong> Significado y simbolismo de los colores</li>
+                            <li>• <strong>Tema 3:</strong> Aplicación del color en diseño gráfico</li>
+                            <li>• <strong>Evaluación:</strong> Examen final y casos prácticos</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Círculo cromático visual -->
+                <div class="bg-gradient-to-r from-red-100 via-yellow-100 via-green-100 via-blue-100 to-purple-100 dark:from-red-900/20 dark:via-yellow-900/20 dark:via-green-900/20 dark:via-blue-900/20 dark:to-purple-900/20 p-6 rounded-lg mb-8">
+                    <h3 class="text-xl font-semibold text-gray-800 dark:text-gray-200 mb-4 text-center">Colores Primarios y Secundarios</h3>
+                    <div class="flex justify-center items-center space-x-4 flex-wrap gap-4">
+                        <div class="text-center">
+                            <div class="color-circle bg-red-500"></div>
+                            <span class="text-sm font-medium text-gray-700 dark:text-gray-300">Rojo</span>
+                        </div>
+                        <div class="text-center">
+                            <div class="color-circle bg-yellow-400"></div>
+                            <span class="text-sm font-medium text-gray-700 dark:text-gray-300">Amarillo</span>
+                        </div>
+                        <div class="text-center">
+                            <div class="color-circle bg-blue-500"></div>
+                            <span class="text-sm font-medium text-gray-700 dark:text-gray-300">Azul</span>
+                        </div>
+                        <div class="text-center">
+                            <div class="color-circle bg-orange-500"></div>
+                            <span class="text-sm font-medium text-gray-700 dark:text-gray-300">Naranja</span>
+                        </div>
+                        <div class="text-center">
+                            <div class="color-circle bg-green-500"></div>
+                            <span class="text-sm font-medium text-gray-700 dark:text-gray-300">Verde</span>
+                        </div>
+                        <div class="text-center">
+                            <div class="color-circle bg-purple-500"></div>
+                            <span class="text-sm font-medium text-gray-700 dark:text-gray-300">Violeta</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-senati-blue text-white p-6 rounded-lg">
+                    <h3 class="text-xl font-semibold mb-4">Importancia para el Diseñador Gráfico</h3>
+                    <p class="text-blue-100">El dominio de la psicología del color es esencial para crear diseños que generen la respuesta emocional deseada. Los colores influyen en las decisiones de compra, la percepción de marca, la legibilidad y la experiencia del usuario. Un diseñador que comprende estos principios puede comunicar mensajes más efectivos y crear conexiones emocionales genuinas con la audiencia.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tema 1: Fundamentos de la psicología del color -->
+        <section id="tema1" class="content-section">
+            <div class="bg-white dark:bg-gray-800 rounded-lg shadow-lg p-8">
+                <h2 class="text-3xl font-bold text-senati-blue dark:text-blue-400 mb-6">Tema 1: Fundamentos de la Psicología del Color</h2>
+                
+                <!-- Qué es la psicología del color -->
+                <div class="mb-8">
+                    <h3 class="text-2xl font-semibold text-senati-dark dark:text-blue-300 mb-4">1.1 ¿Qué es la psicología del color?</h3>
+                    <div class="bg-blue-50 dark:bg-blue-900/20 p-6 rounded-lg mb-4">
+                        <p class="text-gray-700 dark:text-gray-300 mb-4">La psicología del color es el estudio de cómo los colores afectan las percepciones, emociones y comportamientos humanos. Esta disciplina examina las respuestas físicas, mentales y emocionales que los diferentes tonos, saturaciones y brillos provocan en las personas.</p>
+                        
+                        <div class="bg-white dark:bg-gray-700 p-4 rounded border-l-4 border-senati-blue mb-4">
+                            <h4 class="font-semibold text-senati-blue dark:text-blue-400 mb-2">Principios Fundamentales:</h4>
+                            <ul class="text-gray-600 dark:text-gray-400 space-y-1">
+                                <li>• Los colores tienen efectos universales y culturales específicos</li>
+                                <li>• Las respuestas al color pueden ser innatas o aprendidas</li>
+                                <li>• El contexto modifica la percepción del color</li>
+                                <li>• Los colores influyen en decisiones inconscientes</li>
+                            </ul>
+                        </div>
+
+                        <div class="bg-yellow-50 dark:bg-yellow-900/20 p-4 rounded border-l-4 border-yellow-400">
+                            <h4 class="font-semibold text-yellow-800 dark:text-yellow-400 mb-2">Ejemplo en Diseño:</h4>
+                            <p class="text-gray-600 dark:text-gray-400">McDonald's utiliza rojo y amarillo porque el rojo estimula el apetito y crea urgencia, mientras el amarillo evoca felicidad y optimismo, combinación perfecta para comida rápida.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Teoría del color -->
+                <div class="mb-8">
+                    <h3 class="text-2xl font-semibold text-senati-dark dark:text-blue-300 mb-4">1.2 Teoría del color y percepción visual</h3>
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div class="bg-gray-50 dark:bg-gray-700/20 p-4 rounded-lg">
+                            <h4 class="font-semibold text-senati-blue dark:text-blue-400 mb-3">Propiedades del Color:</h4>
+                            <div class="space-y-3">
+                                <div class="border-l-4 border-red-400 pl-3">
+                                    <h5 class="font-semibold text-red-700 dark:text-red-400">Matiz (Hue)</h5>
+                                    <p class="text-sm text-gray-600 dark:text-gray-400">El color puro sin modificaciones (rojo, azul, verde)</p>
+                                </div>
+                                <div class="border-l-4 border-blue-400 pl-3">
+                                    <h5 class="font-semibold text-blue-700 dark:text-blue-400">Saturación</h5>
+                                    <p class="text-sm text-gray-600 dark:text-gray-400">Intensidad o pureza del color</p>
+                                </div>
+                                <div class="border-l-4 border-gray-400 pl-3">
+                                    <h5 class="font-semibold text-gray-700 dark:text-gray-400">Luminosidad</h5>
+                                    <p class="text-sm text-gray-600 dark:text-gray-400">Cantidad de luz que refleja el color</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="bg-blue-50 dark:bg-blue-900/20 p-4 rounded-lg">
+                            <h4 class="font-semibold text-senati-blue dark:text-blue-400 mb-3">Temperatura del Color:</h4>
+                            <div class="space-y-4">
+                                <div class="bg-red-100 dark:bg-red-900/30 p-3 rounded">
+                                    <h5 class="font-semibold text-red-700 dark:text-red-400">Colores Cálidos</h5>
+                                    <p class="text-sm text-gray-700 dark:text-gray-300">Rojo, naranja, amarillo</p>
+                                    <p class="text-xs text-gray-600 dark:text-gray-400">Evocan energía, pasión, alegría</p>
+                                </div>
+                                <div class="bg-blue-100 dark:bg-blue-900/30 p-3 rounded">
+                                    <h5 class="font-semibold text-blue-700 dark:text-blue-400">Colores Fríos</h5>
+                                    <p class="text-sm text-gray-700 dark:text-gray-300">Azul, verde, violeta</p>
+                                    <p class="text-xs text-gray-600 dark:text-gray-400">Transmiten calma, profesionalismo, serenidad</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Respuestas fisiológicas y emocionales -->
+                <div class="mb-8">
+                    <h3 class="text-2xl font-semibold text-senati-dark dark:text-blue-300 mb-4">1.3 Respuestas fisiológicas y emocionales al color</h3>
+                    
+                    <div class="bg-purple-50 dark:bg-purple-900/20 p-6 rounded-lg mb-6">
+                        <h4 class="font-semibold text-purple-800 dark:text-purple-400 mb-4">Efectos Fisiológicos Comprobados:</h4>
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div class="space-y-3">
+                                <div class="bg-white dark:bg-gray-700 p-3 rounded">
+                                    <h5 class="font-semibold text-red-600 dark:text-red-400">Rojo:</h5>
+                                    <ul class="text-sm text-gray-600 dark:text-gray-400 space-y-1">
+                                        <li>• Aumenta presión arterial</li>
+                                        <li>• Estimula el apetito</li>
+                                        <li>• Acelera el ritmo cardíaco</li>
+                                        <li>• Mejora rendimiento físico</li>
+                                    </ul>
+                                </div>
+                                <div class="bg-white dark:bg-gray-700 p-3 rounded">
+                                    <h5 class="font-semibold text-blue-600 dark:text-blue-400">Azul:</h5>
+                                    <ul class="text-sm text-gray-600 dark:text-gray-400 space-y-1">
+                                        <li>• Reduce presión arterial</li>
+                                        <li>• Disminuye el apetito</li>
+                                        <li>• Ralentiza el ritmo cardíaco</li>
+                                        <li>• Mejora concentración</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="space-y-3">
+                                <div class="bg-white dark:bg-gray-700 p-3 rounded">
+                                    <h5 class="font-semibold text-green-600 dark:text-green-400">Verde:</h5>
+                                    <ul class="text-sm text-gray-600 dark:text-gray-400 space-y-1">
+                                        <li>• Reduce fatiga ocular</li>
+                                        <li>• Equilibra emociones</li>
+                                        <li>• Facilita la relajación</li>
+                                        <li>• Mejora la creatividad</li>
+                                    </ul>
+                                </div>
+                                <div class="bg-white dark:bg-gray-700 p-3 rounded">
+                                    <h5 class="font-semibold text-yellow-600 dark:text-yellow-400">Amarillo:</h5>
+                                    <ul class="text-sm text-gray-600 dark:text-gray-400 space-y-1">
+                                        <li>• Estimula actividad mental</li>
+                                        <li>• Mejora la memoria</li>
+                                        <li>• Aumenta energía</li>
+                                        <li>• Puede causar ansiedad en exceso</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Influencia cultural -->
+                <div class="mb-8">
+                    <h3 class="text-2xl font-semibold text-senati-dark dark:text-blue-300 mb-4">1.4 Influencia cultural en la percepción del color</h3>
+                    <div class="bg-orange-50 dark:bg-orange-900/20 p-6 rounded-lg">
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <h4 class="font-semibold text-orange-800 dark:text-orange-400 mb-3">Variaciones Culturales:</h4>
+                                <div class="space-y-3 text-sm">
+                                    <div class="bg-white dark:bg-gray-700 p-3 rounded">
+                                        <strong class="text-gray-800 dark:text-gray-200">Blanco:</strong>
+                                        <p class="text-gray-600 dark:text-gray-400">Pureza en Occidente / Luto en Asia Oriental</p>
+                                    </div>
+                                    <div class="bg-white dark:bg-gray-700 p-3 rounded">
+                                        <strong class="text-gray-800 dark:text-gray-200">Rojo:</strong>
+                                        <p class="text-gray-600 dark:text-gray-400">Amor en Occidente / Buena suerte en China</p>
+                                    </div>
+                                    <div class="bg-white dark:bg-gray-700 p-3 rounded">
+                                        <strong class="text-gray-800 dark:text-gray-200">Verde:</strong>
+                                        <p class="text-gray-600 dark:text-gray-400">Naturaleza universal / Sagrado en Islam</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-orange-800 dark:text-orange-400 mb-3">Implicaciones para el Diseño:</h4>
+                                <ul class="space-y-2 text-gray-700 dark:text-gray-300 text-sm">
+                                    <li>• Investigar el mercado objetivo antes de elegir colores</li>
+                                    <li>• Considerar asociaciones religiosas y culturales</li>
+                                    <li>• Adaptar paletas para mercados internacionales</li>
+                                    <li>• Evaluar contextos históricos y sociales</li>
+                                    <li>• Testear percepciones con usuarios locales</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Caso Práctico Resuelto -->
+                <div class="mb-8">
+                    <h3 class="text-2xl font-semibold text-senati-dark dark:text-blue-300 mb-4">Caso Práctico Resuelto</h3>
+                    <div class="bg-yellow-50 dark:bg-yellow-900/20 p-6 rounded-lg border border-yellow-200 dark:border-yellow-800">
+                        <h4 class="font-semibold text-yellow-800 dark:text-yellow-400 mb-3">Situación: Rediseño de app de meditación y bienestar</h4>
+                        
+                        <div class="space-y-4">
+                            <div>
+                                <h5 class="font-semibold text-gray-800 dark:text-gray-200 mb-2">Problema:</h5>
+                                <p class="text-gray-700 dark:text-gray-300">Una app de meditación tiene baja retención de usuarios. Los datos muestran que los usuarios la encuentran estresante en lugar de relajante.</p>
+                            </div>
+                            
+                            <div>
+                                <h5 class="font-semibold text-gray-800 dark:text-gray-200 mb-2">Análisis del color actual:</h5>
+                                <ul class="space-y-2 text-gray-700 dark:text-gray-300">
+                                    <li><strong>Problemas identificados:</strong> Uso excesivo de naranja brillante y rojo, que generan ansiedad</li>
+                                    <li><strong>Efectos negativos:</strong> Aumento de frecuencia cardíaca, sensación de urgencia</li>
+                                    <li><strong>Desconexión:</strong> Colores contradicen el propósito de relajación</li>
+                                </ul>
+                            </div>
+                            
+                            <div>
+                                <h5 class="font-semibold text-gray-800 dark:text-gray-200 mb-2">Solución aplicada:</h5>
+                                <div class="grid md:grid-cols-2 gap-4">
+                                    <div class="bg-blue-100 dark:bg-blue-900/30 p-3 rounded">
+                                        <strong class="text-blue-800 dark:text-blue-400">Paleta nueva:</strong>
+                                        <ul class="text-sm text-blue-700 dark:text-blue-300 mt-2">
+                                            <li>• Azul suave (calma, confianza)</li>
+                                            <li>• Verde sage (equilibrio, naturaleza)</li>
+                                            <li>• Beige cálido (comodidad, estabilidad)</li>
+                                        </ul>
+                                    </div>
+                                    <div class="bg-green-100 dark:bg-green-900/30 p-3 rounded">
+                                        <strong class="text-green-800 dark:text-green-400">Resultados:</strong>
+                                        <ul class="text-sm text-green-700 dark:text-green-300 mt-2">
+                                            <li>• 45% más retención de usuarios</li>
+                                            <li>• Sesiones 30% más largas</li>
+                                            <li>• Mejores reviews sobre usabilidad</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tarea de Aprendizaje -->
+                <div class="bg-senati-blue text-white p-6 rounded-lg">
+                    <h3 class="text-xl font-semibold mb-4">Tarea de Aprendizaje 1: Análisis de Respuestas Emocionales al Color</h3>
+                    <div class="space-y-4">
+                        <p>Realiza un experimento personal para documentar cómo diferentes colores afectan tu estado emocional y fisiológico:</p>
+                        <div class="bg-blue-800 p-4 rounded">
+                            <h4 class="font-semibold mb-3">Metodología:</h4>
+                            <ol class="list-decimal list-inside space-y-2 text-sm">
+                                <li>Selecciona 6 colores diferentes (2 cálidos, 2 fríos, 2 neutros)</li>
+                                <li>Crea muestras de color de 20x20cm en papel o digital</li>
+                                <li>Durante 5 días, observa cada color por 2 minutos en diferentes momentos</li>
+                                <li>Registra: estado de ánimo antes/después, sensaciones físicas, pensamientos asociados</li>
+                                <li>Documenta diferencias según hora del día, estado previo, contexto</li>
+                                <li>Compara tus resultados con la teoría estudiada</li>
+                            </ol>
+                        </div>
+                        <div class="bg-blue-900 p-4 rounded">
+                            <h4 class="font-semibold mb-2">Entregable:</h4>
+                            <p class="text-sm">Informe de 3-4 páginas con gráficos, tablas comparativas y conclusiones sobre la influencia personal de los colores. Incluye reflexión sobre aplicaciones en diseño.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tema 2: Significado y simbolismo de los colores -->
+        <section id="tema2" class="content-section">
+            <div class="bg-white dark:bg-gray-800 rounded-lg shadow-lg p-8">
+                <h2 class="text-3xl font-bold text-senati-blue dark:text-blue-400 mb-6">Tema 2: Significado y Simbolismo de los Colores</h2>
+                
+                <!-- Colores primarios -->
+                <div class="mb-8">
+                    <h3 class="text-2xl font-semibold text-senati-dark dark:text-blue-300 mb-4">2.1 Análisis detallado de colores primarios</h3>
+                    
+                    <div class="grid md:grid-cols-1 gap-6">
+                        <!-- Rojo -->
+                        <div class="bg-red-50 dark:bg-red-900/20 p-6 rounded-lg border-l-4 border-red-500">
+                            <div class="flex items-center mb-4">
+                                <div class="color-circle bg-red-500 mr-3"></div>
+                                <h4 class="text-2xl font-bold text-red-700 dark:text-red-400">ROJO</h4>
+                            </div>
+                            <div class="grid md:grid-cols-3 gap-4">
+                                <div>
+                                    <h5 class="font-semibold text-red-800 dark:text-red-300 mb-2">Emociones Positivas:</h5>
+                                    <ul class="text-sm text-red-700 dark:text-red-400 space-y-1">
+                                        <li>• Pasión y amor</li>
+                                        <li>• Energía y vitalidad</li>
+                                        <li>• Determinación y fuerza</li>
+                                        <li>• Liderazgo y poder</li>
+                                        <li>• Valentía y coraje</li>
+                                    </ul>
+                                </div>
+                                <div>
+                                    <h5 class="font-semibold text-red-800 dark:text-red-300 mb-2">Emociones Negativas:</h5>
+                                    <ul class="text-sm text-red-700 dark:text-red-400 space-y-1">
+                                        <li>• Agresividad e ira</li>
+                                        <li>• Peligro y alarma</li>
+                                        <li>• Impulsividad</li>
+                                        <li>• Dominancia excesiva</li>
+                                        <li>• Tensión y estrés</li>
+                                    </ul>
+                                </div>
+                                <div>
+                                    <h5 class="font-semibold text-red-800 dark:text-red-300 mb-2">Aplicaciones en Diseño:</h5>
+                                    <ul class="text-sm text-red-700 dark:text-red-400 space-y-1">
+                                        <li>• Botones de acción urgente</li>
+                                        <li>• Marcas de comida rápida</li>
+                                        <li>• Productos de belleza</li>
+                                        <li>• Deportes y fitness</li>
+                                        <li>• Ofertas y descuentos</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="mt-4 bg-white dark:bg-gray-700 p-3 rounded">
+                                <strong class="text-red-800 dark:text-red-400">Ejemplo de marca:</strong>
+                                <span class="text-gray-700 dark:text-gray-300"> Coca-Cola usa rojo para transmitir energía, felicidad y crear una conexión emocional fuerte con momentos de celebración.</span>
+                            </div>
+                        </div>
+
+                        <!-- Azul -->
+                        <div class="bg-blue-50 dark:bg-blue-900/20 p-6 rounded-lg border-l-4 border-blue-500">
+                            <div class="flex items-center mb-4">
+                                <div class="color-circle bg-blue-500 mr-3"></div>
+                                <h4 class="text-2xl font-bold text-blue-700 dark:text-blue-400">AZUL</h4>
+                            </div>
+                            <div class="grid md:grid-cols-3 gap-4">
+                                <div>
+                                    <h5 class="font-semibold text-blue-800 dark:text-blue-300 mb-2">Emociones Positivas:</h5>
+                                    <ul class="text-sm text-blue-700 dark:text-blue-400 space-y-1">
+                                        <li>• Confianza y seguridad</li>
+                                        <li>• Calma y serenidad</li>
+                                        <li>• Profesionalismo</li>
+                                        <li>• Lealtad y honestidad</li>
+                                        <li>• Estabilidad y orden</li>
+                                    </ul>
+                                </div>
+                                <div>
+                                    <h5 class="font-semibold text-blue-800 dark:text-blue-300 mb-2">Emociones Negativas:</h5>
+                                    <ul class="text-sm text-blue-700 dark:text-blue-400 space-y-1">
+                                        <li>• Frialdad y distancia</li>
+                                        <li>• Tristeza y melancolía</li>
+                                        <li>• Rigidez excesiva</li>
+                                        <li>• Falta de creatividad</li>
+                                        <li>• Depresión (tonos oscuros)</li>
+                                    </ul>
+                                </div>
+                                <div>
+                                    <h5 class="font-semibold text-blue-800 dark:text-blue-300 mb-2">Aplicaciones en Diseño:</h5>
+                                    <ul class="text-sm text-blue-700 dark:text-blue-400 space-y-1">
+                                        <li>• Instituciones financieras</li>
+                                        <li>• Tecnología y software</li>
+                                        <li>• Servicios de salud</li>
+                                        <li>• Redes sociales</li>
+                                        <li>• Productos de limpieza</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="mt-4 bg-white dark:bg-gray-700 p-3 rounded">
+                                <strong class="text-blue-800 dark:text-blue-400">Ejemplo de marca:</strong>
+                                <span class="text-gray-700 dark:text-gray-300"> Facebook utiliza azul para generar confianza y sensación de seguridad al compartir información personal.</span>
+                            </div>
+                        </div>
+
+                        <!-- Amarillo -->
+                        <div class="bg-yellow-50 dark:bg-yellow-900/20 p-6 rounded-lg border-l-4 border-yellow-500">
+                            <div class="flex items-center mb-4">
+                                <div class="color-circle bg-yellow-400 mr-3"></div>
+                                <h4 class="text-2xl font-bold text-yellow-800 dark:text-yellow-400">AMARILLO</h4>
+                            </div>
+                            <div class="grid md:grid-cols-3 gap-4">
+                                <div>
+                                    <h5 class="font-semibold text-yellow-800 dark:text-yellow-300 mb-2">Emociones Positivas:</h5>
+                                    <ul class="text-sm text-yellow-800 dark:text-yellow-400 space-y-1">
+                                        <li>• Felicidad y optimismo</li>
+                                        <li>• Creatividad e inspiración</li>
+                                        <li>• Energía mental</li>
+                                        <li>• Calidez y amistad</li>
+                                        <li>• Innovación y claridad</li>
+                                    </ul>
+                                </div>
+                                <div>
+                                    <h5 class="font-semibold text-yellow-800 dark:text-yellow-300 mb-2">Emociones Negativas:</h5>
+                                    <ul class="text-sm text-yellow-800 dark:text-yellow-400 space-y-1">
+                                        <li>• Ansiedad y nerviosismo</li>
+                                        <li>• Irritabilidad (exceso)</li>
+                                        <li>• Superficialidad</li>
+                                        <li>• Impaciencia</li>
+                                        <li>• Cobardía (cultural)</li>
+                                    </ul>
+                                </div>
+                                <div>
+                                    <h5 class="font-semibold text-yellow-800 dark:text-yellow-300 mb-2">Aplicaciones en Diseño:</h5>
+                                    <ul class="text-sm text-yellow-800 dark:text-yellow-400 space-y-1">
+                                        <li>• Productos infantiles</li>
+                                        <li>• Educación y aprendizaje</li>
+                                        <li>• Entretenimiento</li>
+                                        <li>• Productos energéticos</li>
+                                        <li>• Advertencias y señalización</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="mt-4 bg-white dark:bg-gray-700 p-3 rounded">
+                                <strong class="text-yellow-800 dark:text-yellow-400">Ejemplo de marca:</strong>
+                                <span class="text-gray-700 dark:text-gray-300"> McDonald's combina amarillo con rojo para crear una experiencia alegre y estimular el apetito rápidamente.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Colores secundarios -->
+                <div class="mb-8">
+                    <h3 class="text-2xl font-semibold text-senati-dark dark:text-blue-300 mb-4">2.2 Colores secundarios y su impacto</h3>
+                    
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <!-- Verde -->
+                        <div class="bg-green-50 dark:bg-green-900/20 p-4 rounded-lg border border-green-200 dark:border-green-800">
+                            <div class="flex items-center mb-3">
+                                <div class="color-circle bg-green-500 mr-2"></div>
+                                <h4 class="text-lg font-bold text-green-700 dark:text-green-400">VERDE</h4>
+                            </div>
+                            <div class="space-y-3">
+                                <div>
+                                    <h5 class="font-semibold text-green-800 dark:text-green-300 text-sm mb-1">Significados:</h5>
+                                    <p class="text-xs text-green-700 dark:text-green-400">Naturaleza, crecimiento, armonía, dinero, salud, tranquilidad</p>
+                                </div>
+                                <div>
+                                    <h5 class="font-semibold text-green-800 dark:text-green-300 text-sm mb-1">Usos efectivos:</h5>
+                                    <p class="text-xs text-green-700 dark:text-green-400">Marcas ecológicas, finanzas, salud, productos orgánicos</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Naranja -->
+                        <div class="bg-orange-50 dark:bg-orange-900/20 p-4 rounded-lg border border-orange-200 dark:border-orange-800">
+                            <div class="flex items-center mb-3">
+                                <div class="color-circle bg-orange-500 mr-2"></div>
+                                <h4 class="text-lg font-bold text-orange-700 dark:text-orange-400">NARANJA</h4>
+                            </div>
+                            <div class="space-y-3">
+                                <div>
+                                    <h5 class="font-semibold text-orange-800 dark:text-orange-300 text-sm mb-1">Significados:</h5>
+                                    <p class="text-xs text-orange-700 dark:text-orange-400">Entusiasmo, creatividad, determinación, éxito, estímulo</p>
+                                </div>
+                                <div>
+                                    <h5 class="font-semibold text-orange-800 dark:text-orange-300 text-sm mb-1">Usos efectivos:</h5>
+                                    <p class="text-xs text-orange-700 dark:text-orange-400">Call-to-action, deportes, entretenimiento, productos juveniles</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Violeta -->
+                        <div class="bg-purple-50 dark:bg-purple-900/20 p-4 rounded-lg border border-purple-200 dark:border-purple-800">
+                            <div class="flex items-center mb-3">
+                                <div class="color-circle bg-purple-500 mr-2"></div>
+                                <h4 class="text-lg font-bold text-purple-700 dark:text-purple-400">VIOLETA</h4>
+                            </div>
+                            <div class="space-y-3">
+                                <div>
+                                    <h5 class="font-semibold text-purple-800 dark:text-purple-300 text-sm mb-1">Significados:</h5>
+                                    <p class="text-xs text-purple-700 dark:text-purple-400">Lujo, creatividad, misterio, espiritualidad, realeza</p>
+                                </div>
+                                <div>
+                                    <h5 class="font-semibold text-purple-800 dark:text-purple-300 text-sm mb-1">Usos efectivos:</h5>
+                                    <p class="text-xs text-purple-700 dark:text-purple-400">Marcas premium, belleza, tecnología innovadora, arte</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Rosa -->
+                        <div class="bg-pink-50 dark:bg-pink-900/20 p-4 rounded-lg border border-pink-200 dark:border-pink-800">
+                            <div class="flex items-center mb-3">
+                                <div class="color-circle bg-pink-400 mr-2"></div>
+                                <h4 class="text-lg font-bold text-pink-700 dark:text-pink-400">ROSA</h4>
+                            </div>
+                            <div class="space-y-3">
+                                <div>
+                                    <h5 class="font-semibold text-pink-800 dark:text-pink-300 text-sm mb-1">Significados:</h5>
+                                    <p class="text-xs text-pink-700 dark:text-pink-400">Feminidad, romance, ternura, compasión, juventud</p>
+                                </div>
+                                <div>
+                                    <h5 class="font-semibold text-pink-800 dark:text-pink-300 text-sm mb-1">Usos efectivos:</h5>
+                                    <p class="text-xs text-pink-700 dark:text-pink-400">Productos femeninos, cosmética, moda, productos infantiles</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Colores neutros -->
+                <div class="mb-8">
+                    <h3 class="text-2xl font-semibold text-senati-dark dark:text-blue-300 mb-4">2.3 Colores neutros y su poder comunicativo</h3>
+                    <div class="bg-gray-50 dark:bg-gray-700/20 p-6 rounded-lg">
+                        <div class="grid md:grid-cols-4 gap-4">
+                            <div class="text-center p-4 bg-white dark:bg-gray-700 rounded border">
+                                <div class="color-circle bg-black mx-auto mb-2"></div>
+                                <h4 class="font-semibold text-gray-800 dark:text-gray-200 mb-2">NEGRO</h4>
+                                <p class="text-xs text-gray-600 dark:text-gray-400">Elegancia, poder, misterio, sofisticación, autoridad</p>
+                            </div>
+                            <div class="text-center p-4 bg-white dark:bg-gray-700 rounded border">
+                                <div class="color-circle bg-white border-2 border-gray-300 mx-auto mb-2"></div>
+                                <h4 class="font-semibold text-gray-800 dark:text-gray-200 mb-2">BLANCO</h4>
+                                <p class="text-xs text-gray-600 dark:text-gray-400">Pureza, simplicidad, limpieza, minimalismo, espacio</p>
+                            </div>
+                            <div class="text-center p-4 bg-white dark:bg-gray-700 rounded border">
+                                <div class="color-circle bg-gray-500 mx-auto mb-2"></div>
+                                <h4 class="font-semibold text-gray-800 dark:text-gray-200 mb-2">GRIS</h4>
+                                <p class="text-xs text-gray-600 dark:text-gray-400">Neutralidad, equilibrio, profesionalismo, timidez</p>
+                            </div>
+                            <div class="text-center p-4 bg-white dark:bg-gray-700 rounded border">
+                                <div class="color-circle bg-amber-700 mx-auto mb-2"></div>
+                                <h4 class="font-semibold text-gray-800 dark:text-gray-200 mb-2">MARRÓN</h4>
+                                <p class="text-xs text-gray-600 dark:text-gray-400">Estabilidad, confiabilidad, tierra, calidez natural</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Caso Práctico Resuelto -->
+                <div class="mb-8">
+                    <h3 class="text-2xl font-semibold text-senati-dark dark:text-blue-300 mb-4">Caso Práctico Resuelto</h3>
+                    <div class="bg-yellow-50 dark:bg-yellow-900/20 p-6 rounded-lg border border-yellow-200 dark:border-yellow-800">
+                        <h4 class="font-semibold text-yellow-800 dark:text-yellow-400 mb-3">Situación: Rebranding de clínica dental infantil</h4>
+                        
+                        <div class="space-y-4">
+                            <div>
+                                <h5 class="font-semibold text-gray-800 dark:text-gray-200 mb-2">Desafío:</h5>
+                                <p class="text-gray-700 dark:text-gray-300">La clínica tenía decoración en blanco y gris que generaba ansiedad en los niños. Los padres reportaban que sus hijos se negaban a entrar.</p>
+                            </div>
+                            
+                            <div>
+                                <h5 class="font-semibold text-gray-800 dark:text-gray-200 mb-2">Análisis psicológico del color:</h5>
+                                <div class="grid md:grid-cols-2 gap-4">
+                                    <div class="bg-red-100 dark:bg-red-900/30 p-3 rounded">
+                                        <strong class="text-red-800 dark:text-red-400">Colores problemáticos:</strong>
+                                        <ul class="text-sm text-red-700 dark:text-red-300 mt-2">
+                                            <li>• Blanco: frialdad hospitalaria</li>
+                                            <li>• Gris: tristeza, aburrimiento</li>
+                                            <li>• Asociación con dolor/miedo</li>
+                                        </ul>
+                                    </div>
+                                    <div class="bg-green-100 dark:bg-green-900/30 p-3 rounded">
+                                        <strong class="text-green-800 dark:text-green-400">Colores propuestos:</strong>
+                                        <ul class="text-sm text-green-700 dark:text-green-300 mt-2">
+                                            <li>• Verde menta: calma, seguridad</li>
+                                            <li>• Amarillo suave: alegría, optimismo</li>
+                                            <li>• Azul cielo: confianza, tranquilidad</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div>
+                                <h5 class="font-semibold text-gray-800 dark:text-gray-200 mb-2">Implementación y resultados:</h5>
+                                <ul class="space-y-1 text-gray-700 dark:text-gray-300">
+                                    <li>• <strong>Paredes:</strong> Verde menta como color principal (efecto relajante)</li>
+                                    <li>• <strong>Acentos:</strong> Amarillo en mobiliario (estimula alegría)</li>
+                                    <li>• <strong>Señalética:</strong> Azul suave (genera confianza)</li>
+                                    <li>• <strong>Resultados:</strong> 70% menos quejas, 40% menos ansiedad reportada, mejor cooperación infantil</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tarea de Aprendizaje -->
+                <div class="bg-senati-blue text-white p-6 rounded-lg">
+                    <h3 class="text-xl font-semibold mb-4">Tarea de Aprendizaje 2: Mapeo del simbolismo cultural del color</h3>
+                    <div class="space-y-4">
+                        <p>Investiga y documenta cómo 5 colores diferentes son percibidos en 3 culturas distintas:</p>
+                        <div class="bg-blue-800 p-4 rounded">
+                            <h4 class="font-semibold mb-3">Proceso de investigación:</h4>
+                            <ol class="list-decimal list-inside space-y-2 text-sm">
+                                <li>Selecciona 5 colores (incluye al menos 1 primario, 1 secundario, 1 neutro)</li>
+                                <li>Investiga su significado en: cultura occidental, una cultura asiática, una cultura latinoamericana</li>
+                                <li>Documenta diferencias en contextos: religioso, comercial, social</li>
+                                <li>Busca ejemplos de marcas que adaptaron colores para diferentes mercados</li>
+                                <li>Identifica casos donde el color causó problemas culturales</li>
+                                <li>Propón estrategias para diseño multicultural</li>
+                            </ol>
+                        </div>
+                        <div class="bg-blue-900 p-4 rounded">
+                            <h4 class="font-semibold mb-2">Entregable:</h4>
+                            <p class="text-sm">Tabla comparativa visual con ejemplos gráficos, análisis de casos reales y recomendaciones para diseñadores que trabajen con audiencias multiculturales.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tema 3: Aplicación del color en diseño gráfico -->
+        <section id="tema3" class="content-section">
+            <div class="bg-white dark:bg-gray-800 rounded-lg shadow-lg p-8">
+                <h2 class="text-3xl font-bold text-senati-blue dark:text-blue-400 mb-6">Tema 3: Aplicación del Color en Diseño Gráfico</h2>
+                
+                <!-- Armonías cromáticas -->
+                <div class="mb-8">
+                    <h3 class="text-2xl font-semibold text-senati-dark dark:text-blue-300 mb-4">3.1 Armonías cromáticas y esquemas de color</h3>
+                    
+                    <div class="grid md:grid-cols-2 gap-6 mb-6">
+                        <!-- Armonías básicas -->
+                        <div class="bg-blue-50 dark:bg-blue-900/20 p-6 rounded-lg">
+                            <h4 class="font-semibold text-senati-blue dark:text-blue-400 mb-4">Armonías Fundamentales:</h4>
+                            <div class="space-y-4">
+                                <div class="bg-white dark:bg-gray-700 p-3 rounded">
+                                    <h5 class="font-semibold text-blue-800 dark:text-blue-300 mb-2">Monocromática</h5>
+                                    <p class="text-sm text-gray-600 dark:text-gray-400 mb-2">Variaciones de un solo color (tono, saturación, luminosidad)</p>
+                                    <div class="flex space-x-2">
+                                        <div class="color-circle bg-blue-200" style="width: 20px; height: 20px;"></div>
+                                        <div class="color-circle bg-blue-400" style="width: 20px; height: 20px;"></div>
+                                        <div class="color-circle bg-blue-600" style="width: 20px; height: 20px;"></div>
+                                        <div class="color-circle bg-blue-800" style="width: 20px; height: 20px;"></div>
+                                    </div>
+                                    <p class="text-xs text-gray-500 dark:text-gray-500 mt-1">Uso: Elegancia, simplicidad, cohesión visual</p>
+                                </div>
+                                
+                                <div class="bg-white dark:bg-gray-700 p-3 rounded">
+                                    <h5 class="font-semibold text-blue-800 dark:text-blue-300 mb-2">Análoga</h5>
+                                    <p class="text-sm text-gray-600 dark:text-gray-400 mb-2">Colores adyacentes en el círculo cromático</p>
+                                    <div class="flex space-x-2">
+                                        <div class="color-circle bg-blue-500" style="width: 20px; height: 20px;"></div>
+                                        <div class="color-circle bg-blue-400" style="width: 20px; height: 20px;"></div>
+                                        <div class="color-circle bg-cyan-400" style="width: 20px; height: 20px;"></div>
+                                        <div class="color-circle bg-teal-400" style="width: 20px; height: 20px;"></div>
+                                    </div>
+                                    <p class="text-xs text-gray-500 dark:text-gray-500 mt-1">Uso: Armonía natural, paisajes, gradientes</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Armonías avanzadas -->
+                        <div class="bg-purple-50 dark:bg-purple-900/20 p-6 rounded-lg">
+                            <h4 class="font-semibold text-purple-700 dark:text-purple-400 mb-4">Armonías Contrastantes:</h4>
+                            <div class="space-y-4">
+                                <div class="bg-white dark:bg-gray-700 p-3 rounded">
+                                    <h5 class="font-semibold text-purple-800 dark:text-purple-300 mb-2">Complementaria</h5>
+                                    <p class="text-sm text-gray-600 dark:text-gray-400 mb-2">Colores opuestos en el círculo cromático</p>
+                                    <div class="flex space-x-2">
+                                        <div class="color-circle bg-red-500" style="width: 20px; height: 20px;"></div>
+                                        <div class="color-circle bg-green-500" style="width: 20px; height: 20px;"></div>
+                                        <div class="color-circle bg-blue-500" style="width: 20px; height: 20px;"></div>
+                                        <div class="color-circle bg-orange-500" style="width: 20px; height: 20px;"></div>
+                                    </div>
+                                    <p class="text-xs text-gray-500 dark:text-gray-500 mt-1">Uso: Máximo contraste, atención, impacto visual</p>
+                                </div>
+                                
+                                <div class="bg-white dark:bg-gray-700 p-3 rounded">
+                                    <h5 class="font-semibold text-purple-800 dark:text-purple-300 mb-2">Triádica</h5>
+                                    <p class="text-sm text-gray-600 dark:text-gray-400 mb-2">Tres colores equidistantes en el círculo</p>
+                                    <div class="flex space-x-2">
+                                        <div class="color-circle bg-red-500" style="width: 20px; height: 20px;"></div>
+                                        <div class="color-circle bg-yellow-400" style="width: 20px; height: 20px;"></div>
+                                        <div class="color-circle bg-blue-500" style="width: 20px; height: 20px;"></div>
+                                    </div>
+                                    <p class="text-xs text-gray-500 dark:text-gray-500 mt-1">Uso: Vibrante, dinámico, equilibrado</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Aplicación práctica -->
+                    <div class="bg-gray-50 dark:bg-gray-700/20 p-6 rounded-lg">
+                        <h4 class="font-semibold text-gray-800 dark:text-gray-200 mb-4">Guía de selección por propósito:</h4>
+                        <div class="grid md:grid-cols-3 gap-4">
+                            <div class="text-center p-3 bg-white dark:bg-gray-700 rounded">
+                                <h5 class="font-semibold text-green-700 dark:text-green-400 mb-2">Corporativo/Profesional</h5>
+                                <p class="text-sm text-gray-600 dark:text-gray-400">Monocromática o análoga en azules/grises</p>
+                            </div>
+                            <div class="text-center p-3 bg-white dark:bg-gray-700 rounded">
+                                <h5 class="font-semibold text-orange-700 dark:text-orange-400 mb-2">Llamar Atención</h5>
+                                <p class="text-sm text-gray-600 dark:text-gray-400">Complementaria con alto contraste</p>
+                            </div>
+                            <div class="text-center p-3 bg-white dark:bg-gray-700 rounded">
+                                <h5 class="font-semibold text-purple-700 dark:text-purple-400 mb-2">Creativo/Artístico</h5>
+                                <p class="text-sm text-gray-600 dark:text-gray-400">Triádica o complementaria dividida</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Psicología del color en branding -->
+                <div class="mb-8">
+                    <h3 class="text-2xl font-semibold text-senati-dark dark:text-blue-300 mb-4">3.2 Psicología del color en branding y marketing</h3>
+                    
+                    <div class="bg-green-50 dark:bg-green-900/20 p-6 rounded-lg mb-6">
+                        <h4 class="font-semibold text-green-800 dark:text-green-400 mb-4">Estrategias por industria:</h4>
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div class="space-y-4">
+                                <div class="bg-white dark:bg-gray-700 p-4 rounded border-l-4 border-red-400">
+                                    <h5 class="font-semibold text-red-700 dark:text-red-400 mb-2">Alimentación y Restaurantes</h5>
+                                    <ul class="text-sm text-gray-700 dark:text-gray-300 space-y-1">
+                                        <li>• <strong>Rojo/Naranja:</strong> Estimula apetito, crea urgencia</li>
+                                        <li>• <strong>Verde:</strong> Productos orgánicos, saludables</li>
+                                        <li>• <strong>Amarillo:</strong> Felicidad, comida rápida</li>
+                                        <li>• <strong>Marrón:</strong> Productos artesanales, café</li>
+                                    </ul>
+                                </div>
+                                
+                                <div class="bg-white dark:bg-gray-700 p-4 rounded border-l-4 border-blue-400">
+                                    <h5 class="font-semibold text-blue-700 dark:text-blue-400 mb-2">Tecnología y Finanzas</h5>
+                                    <ul class="text-sm text-gray-700 dark:text-gray-300 space-y-1">
+                                        <li>• <strong>Azul:</strong> Confianza, seguridad, estabilidad</li>
+                                        <li>• <strong>Gris:</strong> Profesionalismo, neutralidad</li>
+                                        <li>• <strong>Negro:</strong> Sofisticación, premium</li>
+                                        <li>• <strong>Blanco:</strong> Simplicidad, limpieza</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            
+                            <div class="space-y-4">
+                                <div class="bg-white dark:bg-gray-700 p-4 rounded border-l-4 border-purple-400">
+                                    <h5 class="font-semibold text-purple-700 dark:text-purple-400 mb-2">Belleza y Lujo</h5>
+                                    <ul class="text-sm text-gray-700 dark:text-gray-300 space-y-1">
+                                        <li>• <strong>Violeta:</strong> Lujo, creatividad, misterio</li>
+                                        <li>• <strong>Rosa:</strong> Feminidad, dulzura, romance</li>
+                                        <li>• <strong>Negro/Dorado:</strong> Exclusividad, elegancia</li>
+                                        <li>• <strong>Blanco:</strong> Pureza, simplicidad</li>
+                                    </ul>
+                                </div>
+                                
+                                <div class="bg-white dark:bg-gray-700 p-4 rounded border-l-4 border-green-400">
+                                    <h5 class="font-semibold text-green-700 dark:text-green-400 mb-2">Salud y Bienestar</h5>
+                                    <ul class="text-sm text-gray-700 dark:text-gray-300 space-y-1">
+                                        <li>• <strong>Verde:</strong> Naturaleza, curación, equilibrio</li>
+                                        <li>• <strong>Azul:</strong> Calma, confianza, higiene</li>
+                                        <li>• <strong>Blanco:</strong> Limpieza, esterilidad</li>
+                                        <li>• <strong>Amarillo suave:</strong> Optimismo, energía</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Accesibilidad y contraste -->
+                <div class="mb-8">
+                    <h3 class="text-2xl font-semibold text-senati-dark dark:text-blue-300 mb-4">3.3 Accesibilidad y contraste cromático</h3>
+                    
+                    <div class="bg-orange-50 dark:bg-orange-900/20 p-6 rounded-lg">
+                        <h4 class="font-semibold text-orange-800 dark:text-orange-400 mb-4">Principios de accesibilidad visual:</h4>
+                        
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <h5 class="font-semibold text-gray-800 dark:text-gray-200 mb-3">Ratio de contraste (WCAG):</h5>
+                                <div class="space-y-3">
+                                    <div class="bg-white dark:bg-gray-700 p-3 rounded border">
+                                        <div class="flex justify-between items-center mb-2">
+                                            <span class="font-semibold text-gray-800 dark:text-gray-200">Nivel AA</span>
+                                            <span class="text-sm text-gray-600 dark:text-gray-400">Mínimo recomendado</span>
+                                        </div>
+                                        <ul class="text-sm text-gray-700 dark:text-gray-300 space-y-1">
+                                            <li>• Texto normal: 4.5:1</li>
+                                            <li>• Texto grande: 3:1</li>
+                                            <li>• Elementos gráficos: 3:1</li>
+                                        </ul>
+                                    </div>
+                                    
+                                    <div class="bg-white dark:bg-gray-700 p-3 rounded border">
+                                        <div class="flex justify-between items-center mb-2">
+                                            <span class="font-semibold text-gray-800 dark:text-gray-200">Nivel AAA</span>
+                                            <span class="text-sm text-gray-600 dark:text-gray-400">Óptimo</span>
+                                        </div>
+                                        <ul class="text-sm text-gray-700 dark:text-gray-300 space-y-1">
+                                            <li>• Texto normal: 7:1</li>
+                                            <li>• Texto grande: 4.5:1</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div>
+                                <h5 class="font-semibold text-gray-800 dark:text-gray-200 mb-3">Consideraciones especiales:</h5>
+                                <div class="space-y-3">
+                                    <div class="bg-white dark:bg-gray-700 p-3 rounded">
+                                        <h6 class="font-semibold text-red-700 dark:text-red-400 mb-1">Daltonismo</h6>
+                                        <ul class="text-sm text-gray-600 dark:text-gray-400 space-y-1">
+                                            <li>• No usar solo color para información crítica</li>
+                                            <li>• Probar con simuladores de daltonismo</li>
+                                            <li>• Usar patrones/texturas adicionales</li>
+                                        </ul>
+                                    </div>
+                                    
+                                    <div class="bg-white dark:bg-gray-700 p-3 rounded">
+                                        <h6 class="font-semibold text-blue-700 dark:text-blue-400 mb-1">Baja visión</h6>
+                                        <ul class="text-sm text-gray-600 dark:text-gray-400 space-y-1">
+                                            <li>• Aumentar tamaños de texto</li>
+                                            <li>• Usar colores de alto contraste</li>
+                                            <li>• Evitar texto sobre imágenes complejas</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Caso Práctico Integrador -->
+                <div class="mb-8">
+                    <h3 class="text-2xl font-semibold text-senati-dark dark:text-blue-300 mb-4">Caso Práctico Integrador</h3>
+                    <div class="bg-yellow-50 dark:bg-yellow-900/20 p-6 rounded-lg border border-yellow-200 dark:border-yellow-800">
+                        <h4 class="font-semibold text-yellow-800 dark:text-yellow-400 mb-3">Proyecto: Rediseño de app bancaria para millennials</h4>
+                        
+                        <div class="space-y-4">
+                            <div>
+                                <h5 class="font-semibold text-gray-800 dark:text-gray-200 mb-2">Desafío inicial:</h5>
+                                <p class="text-gray-700 dark:text-gray-300">Banco tradicional con imagen conservadora quiere atraer usuarios de 25-35 años sin perder confianza de clientes actuales.</p>
+                            </div>
+                            
+                            <div class="grid md:grid-cols-2 gap-4">
+                                <div>
+                                    <h5 class="font-semibold text-gray-800 dark:text-gray-200 mb-2">Análisis de audiencia:</h5>
+                                    <ul class="space-y-1 text-sm text-gray-700 dark:text-gray-300">
+                                        <li><strong>Millennials buscan:</strong> Modernidad, simplicidad, transparencia</li>
+                                        <li><strong>Clientes actuales valoran:</strong> Estabilidad, confianza, profesionalismo</li>
+                                        <li><strong>Punto común:</strong> Seguridad y confiabilidad</li>
+                                    </ul>
+                                </div>
+                                <div>
+                                    <h5 class="font-semibold text-gray-800 dark:text-gray-200 mb-2">Estrategia cromática:</h5>
+                                    <ul class="space-y-1 text-sm text-gray-700 dark:text-gray-300">
+                                        <li><strong>Base:</strong> Azul corporativo (confianza mantenida)</li>
+                                        <li><strong>Modernización:</strong> Tonos más vibrantes y claros</li>
+                                        <li><strong>Acentos:</strong> Verde menta (frescura, crecimiento)</li>
+                                        <li><strong>Neutrales:</strong> Grises cálidos en lugar de fríos</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            
+                            <div>
+                                <h5 class="font-semibold text-gray-800 dark:text-gray-200 mb-2">Implementación y resultados:</h5>
+                                <div class="bg-white dark:bg-gray-700 p-4 rounded">
+                                    <div class="grid md:grid-cols-3 gap-4">
+                                        <div>
+                                            <h6 class="font-semibold text-blue-700 dark:text-blue-400 mb-1">Paleta Final:</h6>
+                                            <div class="flex space-x-2 mb-2">
+                                                <div class="color-circle bg-blue-600" style="width: 25px; height: 25px;"></div>
+                                                <div class="color-circle bg-green-400" style="width: 25px; height: 25px;"></div>
+                                                <div class="color-circle bg-gray-400" style="width: 25px; height: 25px;"></div>
+                                            </div>
+                                            <p class="text-xs text-gray-600 dark:text-gray-400">Azul + Verde menta + Gris cálido</p>
+                                        </div>
+                                        <div>
+                                            <h6 class="font-semibold text-green-700 dark:text-green-400 mb-1">Efectos Positivos:</h6>
+                                            <ul class="text-xs text-gray-600 dark:text-gray-400 space-y-1">
+                                                <li>• +60% registros millennials</li>
+                                                <li>• +25% tiempo en app</li>
+                                                <li>• 95% satisfacción clientes actuales</li>
+                                            </ul>
+                                        </div>
+                                        <div>
+                                            <h6 class="font-semibold text-purple-700 dark:text-purple-400 mb-1">Lecciones Aprendidas:</h6>
+                                            <ul class="text-xs text-gray-600 dark:text-gray-400 space-y-1">
+                                                <li>• Evolución gradual vs revolución</li>
+                                                <li>• Testing A/B por segmentos</li>
+                                                <li>• Mantener elementos de confianza</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tarea de Aprendizaje -->
+                <div class="bg-senati-blue text-white p-6 rounded-lg">
+                    <h3 class="text-xl font-semibold mb-4">Tarea de Aprendizaje 3: Desarrollo de sistema cromático completo</h3>
+                    <div class="space-y-4">
+                        <p>Crea un sistema cromático integral para una marca ficticia, aplicando todos los principios psicológicos del color:</p>
+                        <div class="bg-blue-800 p-4 rounded">
+                            <h4 class="font-semibold mb-3">Proyecto paso a paso:</h4>
+                            <ol class="list-decimal list-inside space-y-2 text-sm">
+                                <li>Define una empresa ficticia (industria, valores, público objetivo)</li>
+                                <li>Investiga competencia directa e indirecta (análisis cromático)</li>
+                                <li>Justifica elección de colores primarios basado en psicología del color</li>
+                                <li>Desarrolla paleta completa con armonías cromáticas</li>
+                                <li>Especifica usos para cada color (jerárquicos, funcionales, emocionales)</li>
+                                <li>Verifica accesibilidad y contraste</li>
+                                <li>Crea aplicaciones: logo, tarjeta, web mockup, packaging</li>
+                                <li>Documenta variaciones para diferentes contextos culturales</li>
+                            </ol>
+                        </div>
+                        <div class="bg-blue-900 p-4 rounded">
+                            <h4 class="font-semibold mb-2">Entregable:</h4>
+                            <p class="text-sm">Manual de identidad cromática de 8-10 páginas con: investigación, justificación psicológica, especificaciones técnicas, aplicaciones prácticas y guías de uso.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Examen Final -->
+        <section id="examen" class="content-section">
+            <div class="bg-white dark:bg-gray-800 rounded-lg shadow-lg p-8">
+                <h2 class="text-3xl font-bold text-senati-blue dark:text-blue-400 mb-6">Examen Final - Psicología del Color</h2>
+                
+                <div id="exam-instructions" class="mb-6">
+                    <div class="bg-blue-50 dark:bg-blue-900/20 p-6 rounded-lg mb-4">
+                        <h3 class="text-xl font-semibold text-senati-blue dark:text-blue-400 mb-3">Instrucciones</h3>
+                        <ul class="space-y-2 text-gray-700 dark:text-gray-300">
+                            <li>• El examen consta de 20 preguntas de opción múltiple</li>
+                            <li>• Cada pregunta vale 1 punto (Total: 20 puntos)</li>
+                            <li>• Debes responder todas las preguntas</li>
+                            <li>• Al finalizar verás tu calificación</li>
+                            <li>• Lee cuidadosamente cada pregunta antes de responder</li>
+                        </ul>
+                    </div>
+                    <button onclick="startExam()" class="bg-senati-blue text-white px-6 py-3 rounded-lg hover:bg-senati-dark transition-colors">Iniciar Examen</button>
+                </div>
+
+                <div id="exam-content" style="display: none;">
+                    <div id="question-container" class="mb-6">
+                        <!-- Las preguntas se cargarán aquí dinámicamente -->
+                    </div>
+                    
+                    <div class="flex justify-between items-center">
+                        <div class="text-sm text-gray-600 dark:text-gray-400">
+                            Pregunta <span id="current-question">1</span> de 20
+                        </div>
+                        <div class="space-x-3">
+                            <button onclick="previousQuestion()" id="prev-btn" class="bg-gray-300 dark:bg-gray-600 text-gray-700 dark:text-gray-300 px-4 py-2 rounded hover:bg-gray-400 dark:hover:bg-gray-500 transition-colors" disabled>Anterior</button>
+                            <button onclick="nextQuestion()" id="next-btn" class="bg-senati-blue text-white px-4 py-2 rounded hover:bg-senati-dark transition-colors">Siguiente</button>
+                            <button onclick="submitExam()" id="submit-btn" class="bg-green-600 text-white px-4 py-2 rounded hover:bg-green-700 transition-colors" style="display: none;">Finalizar Examen</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="exam-results" style="display: none;">
+                    <div class="text-center p-8">
+                        <h3 class="text-2xl font-bold text-senati-blue dark:text-blue-400 mb-4">Resultados del Examen</h3>
+                        <div id="score-display" class="text-6xl font-bold mb-4"></div>
+                        <div id="score-message" class="text-xl mb-6"></div>
+                        <div id="score-details" class="bg-gray-50 dark:bg-gray-700/20 p-4 rounded-lg">
+                            <!-- Detalles de la calificación -->
+                        </div>
+                        <button onclick="resetExam()" class="mt-6 bg-senati-blue text-white px-6 py-3 rounded-lg hover:bg-senati-dark transition-colors">Reintentar Examen</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Casos Prácticos Grupales -->
+        <section id="casos" class="content-section">
+            <div class="bg-white dark:bg-gray-800 rounded-lg shadow-lg p-8">
+                <h2 class="text-3xl font-bold text-senati-blue dark:text-blue-400 mb-6">Casos Prácticos Grupales</h2>
+                
+                <div class="bg-blue-50 dark:bg-blue-900/20 p-6 rounded-lg mb-8">
+                    <h3 class="text-xl font-semibold text-senati-blue dark:text-blue-400 mb-3">Instrucciones Generales</h3>
+                    <ul class="space-y-2 text-gray-700 dark:text-gray-300">
+                        <li>• Formar grupos de 4 estudiantes</li>
+                        <li>• Cada grupo debe elegir un caso práctico diferente</li>
+                        <li>• Aplicar principios de psicología del color aprendidos</li>
+                        <li>• Justificar todas las decisiones cromáticas con fundamento teórico</li>
+                        <li>• Preparar presentación de 20-25 minutos por grupo</li>
+                    </ul>
+                </div>
+
+                <!-- Caso 1 -->
+                <div class="mb-8">
+                    <div class="bg-gradient-to-r from-red-100 to-pink-100 dark:from-red-900/20 dark:to-pink-900/20 p-6 rounded-lg">
+                        <h3 class="text-xl font-bold text-red-800 dark:text-red-400 mb-4">Caso 1: Cadena de Restaurantes de Comida Saludable</h3>
+                        
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <h4 class="font-semibold text-gray-800 dark:text-gray-200 mb-3">Contexto del Proyecto:</h4>
+                                <p class="text-gray-700 dark:text-gray-300 text-sm mb-4">Nueva cadena de restaurantes que ofrece comida rápida saludable para millennials y Gen Z. Quieren diferenciarse de la comida rápida tradicional y posicionarse como la opción consciente y nutritiva.</p>
+                                
+                                <h4 class="font-semibold text-gray-800 dark:text-gray-200 mb-3">Desafíos cromáticos:</h4>
+                                <ul class="text-gray-600 dark:text-gray-400 text-sm space-y-1">
+                                    <li>• Evitar clichés del "verde = saludable"</li>
+                                    <li>• Mantener apetito visual sin ser agresivo</li>
+                                    <li>• Comunicar rapidez pero no prisa</li>
+                                    <li>• Atraer jóvenes manteniendo credibilidad nutricional</li>
+                                </ul>
+                            </div>
+                            
+                            <div>
+                                <h4 class="font-semibold text-gray-800 dark:text-gray-200 mb-3">Actividades del grupo:</h4>
+                                <ol class="text-gray-600 dark:text-gray-400 text-sm space-y-1 list-decimal list-inside">
+                                    <li>Analizar psicología del color en competencia directa</li>
+                                    <li>Investigar preferencias cromáticas del público objetivo</li>
+                                    <li>Estudiar asociaciones culturales con colores y comida</li>
+                                    <li>Crear 3 propuestas de paleta con justificación psicológica</li>
+                                    <li>Aplicar en: logo, packaging, local, app móvil</li>
+                                    <li>Testear efectividad con focus groups</li>
+                                    <li>Documentar adaptaciones para diferentes mercados</li>
+                                </ol>
+                                
+                                <div class="mt-4 bg-red-200 dark:bg-red-900/40 p-3 rounded">
+                                    <h5 class="font-semibold text-red-800 dark:text-red-400 mb-1">Entregables:</h5>
+                                    <p class="text-red-700 dark:text-red-300 text-sm">Sistema cromático completo, manual de aplicación, research de audiencia, prototipos aplicados.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Caso 2 -->
+                <div class="mb-8">
+                    <div class="bg-gradient-to-r from-blue-100 to-cyan-100 dark:from-blue-900/20 dark:to-cyan-900/20 p-6 rounded-lg">
+                        <h3 class="text-xl font-bold text-blue-800 dark:text-blue-400 mb-4">Caso 2: Plataforma de Salud Mental para Jóvenes</h3>
+                        
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <h4 class="font-semibold text-gray-800 dark:text-gray-200 mb-3">Contexto del Proyecto:</h4>
+                                <p class="text-gray-700 dark:text-gray-300 text-sm mb-4">App y plataforma web que conecta jóvenes (16-25 años) con psicólogos especializados. Buscan reducir el estigma de la terapia y crear un ambiente acogedor que inspire confianza y calma.</p>
+                                
+                                <h4 class="font-semibold text-gray-800 dark:text-gray-200 mb-3">Consideraciones especiales:</h4>
+                                <ul class="text-gray-600 dark:text-gray-400 text-sm space-y-1">
+                                    <li>• Usuarios pueden estar en crisis emocional</li>
+                                    <li>• Necesidad de transmitir profesionalismo y calidez</li>
+                                    <li>• Evitar colores que generen ansiedad o depresión</li>
+                                    <li>• Considerar accesibilidad visual y daltonismo</li>
+                                </ul>
+                            </div>
+                            
+                            <div>
+                                <h4 class="font-semibold text-gray-800 dark:text-gray-200 mb-3">Metodología de trabajo:</h4>
+                                <ol class="text-gray-600 dark:text-gray-400 text-sm space-y-1 list-decimal list-inside">
+                                    <li>Investigar efectos fisiológicos de colores en ansiedad/depresión</li>
+                                    <li>Entrevistar psicólogos sobre preferencias cromáticas</li>
+                                    <li>Analizar apps de wellness y salud mental existentes</li>
+                                    <li>Crear moodboards basados en emociones objetivo</li>
+                                    <li>Desarrollar sistema cromático modular por sección</li>
+                                    <li>Probar con usuarios reales en diferentes estados emocionales</li>
+                                    <li>Adaptar basado en feedback especializado</li>
+                                </ol>
+                                
+                                <div class="mt-4 bg-blue-200 dark:bg-blue-900/40 p-3 rounded">
+                                    <h5 class="font-semibold text-blue-800 dark:text-blue-400 mb-1">Entregables:</h5>
+                                    <p class="text-blue-700 dark:text-blue-300 text-sm">Prototipo funcional con sistemas cromáticos adaptativos, guía de accesibilidad, validación con expertos.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Caso 3 -->
+                <div class="mb-8">
+                    <div class="bg-gradient-to-r from-purple-100 to-pink-100 dark:from-purple-900/20 dark:to-pink-900/20 p-6 rounded-lg">
+                        <h3 class="text-xl font-bold text-purple-800 dark:text-purple-400 mb-4">Caso 3: Marca de Moda Sostenible y Ética</h3>
+                        
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <h4 class="font-semibold text-gray-800 dark:text-gray-200 mb-3">Contexto del Proyecto:</h4>
+                                <p class="text-gray-700 dark:text-gray-300 text-sm mb-4">Startup de moda que produce ropa a partir de materiales reciclados y procesos éticos. Target: mujeres conscientes de 25-45 años con poder adquisitivo medio-alto. Necesitan comunicar lujo accesible y responsabilidad ambiental.</p>
+                                
+                                <h4 class="font-semibold text-gray-800 dark:text-gray-200 mb-3">Objetivos cromáticos:</h4>
+                                <ul class="text-gray-600 dark:text-gray-400 text-sm space-y-1">
+                                    <li>• Transmitir sofisticación sin ostentación</li>
+                                    <li>• Comunicar valores ambientales de forma elegante</li>
+                                    <li>• Diferenciarse de fast fashion y luxury tradicional</li>
+                                    <li>• Funcionar en múltiples touchpoints (web, tienda, packaging)</li>
+                                </ul>
+                            </div>
+                            
+                            <div>
+                                <h4 class="font-semibold text-gray-800 dark:text-gray-200 mb-3">Desarrollo del proyecto:</h4>
+                                <ol class="text-gray-600 dark:text-gray-400 text-sm space-y-1 list-decimal list-inside">
+                                    <li>Investigar psicología del lujo vs sostenibilidad</li>
+                                    <li>Analizar marcas fashion de diferentes segmentos</li>
+                                    <li>Mapear journey cromático del customer experience</li>
+                                    <li>Crear paletas que evolucionen por temporada</li>
+                                    <li>Diseñar sistema flexible para colaboraciones</li>
+                                    <li>Aplicar en: identidad, packaging, retail, digital</li>
+                                    <li>Planificar estrategia de comunicación cromática en redes</li>
+                                </ol>
+                                
+                                <div class="mt-4 bg-purple-200 dark:bg-purple-900/40 p-3 rounded">
+                                    <h5 class="font-semibold text-purple-800 dark:text-purple-400 mb-1">Entregables:</h5>
+                                    <p class="text-purple-700 dark:text-purple-300 text-sm">Brand book cromático, aplicaciones 360°, calendario de paletas estacionales, estrategia de comunicación visual.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Caso 4 -->
+                <div class="mb-8">
+                    <div class="bg-gradient-to-r from-green-100 to-yellow-100 dark:from-green-900/20 dark:to-yellow-900/20 p-6 rounded-lg">
+                        <h3 class="text-xl font-bold text-green-800 dark:text-green-400 mb-4">Caso 4: Videojuego Educativo para Niños</h3>
+                        
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <h4 class="font-semibold text-gray-800 dark:text-gray-200 mb-3">Contexto del Proyecto:</h4>
+                                <p class="text-gray-700 dark:text-gray-300 text-sm mb-4">Videojuego móvil que enseña matemáticas y ciencias a niños de 6-12 años. Debe ser atractivo para mantener atención, pero no sobreestimulante. Los padres también deben percibir valor educativo serio.</p>
+                                
+                                <h4 class="font-semibold text-gray-800 dark:text-gray-200 mb-3">Doble audiencia:</h4>
+                                <ul class="text-gray-600 dark:text-gray-400 text-sm space-y-1">
+                                    <li>• <strong>Niños:</strong> Diversión, aventura, personalización</li>
+                                    <li>• <strong>Padres:</strong> Educación, seguridad, valor pedagógico</li>
+                                    <li>• <strong>Educadores:</strong> Herramienta de apoyo curricular</li>
+                                    <li>• <strong>Consideración especial:</strong> Evitar fatiga visual y sobreexcitación</li>
+                                </ul>
+                            </div>
+                            
+                            <div>
+                                <h4 class="font-semibold text-gray-800 dark:text-gray-200 mb-3">Metodología de diseño:</h4>
+                                <ol class="text-gray-600 dark:text-gray-400 text-sm space-y-1 list-decimal list-inside">
+                                    <li>Investigar psicología del color en desarrollo infantil</li>
+                                    <li>Analizar juegos educativos exitosos y tradicionales</li>
+                                    <li>Estudiar efectos de colores en concentración infantil</li>
+                                    <li>Crear paletas diferenciadas por área temática (mate, ciencias)</li>
+                                    <li>Diseñar progresión cromática según avance del niño</li>
+                                    <li>Testear con grupos de niños en escuelas</li>
+                                    <li>Validar con pedagogos y psicólogos infantiles</li>
+                                </ol>
+                                
+                                <div class="mt-4 bg-green-200 dark:bg-green-900/40 p-3 rounded">
+                                    <h5 class="font-semibold text-green-800 dark:text-green-400 mb-1">Entregables:</h5>
+                                    <p class="text-green-700 dark:text-green-300 text-sm">Prototipo jugable, sistema cromático progresivo, research con niños, validación pedagógica, guía de implementación.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Criterios de evaluación -->
+                <div class="bg-senati-blue text-white p-6 rounded-lg">
+                    <h3 class="text-xl font-semibold mb-4">Criterios de Evaluación</h3>
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <h4 class="font-semibold mb-3">Fundamento Teórico (35%):</h4>
+                            <ul class="space-y-1 text-blue-100 text-sm">
+                                <li>• Aplicación correcta de principios psicológicos del color</li>
+                                <li>• Justificación científica de decisiones cromáticas</li>
+                                <li>• Consideración de efectos fisiológicos y emocionales</li>
+                                <li>• Análisis cultural y contextual</li>
+                            </ul>
+                        </div>
+                        
+                        <div>
+                            <h4 class="font-semibold mb-3">Solución Creativa (30%):</h4>
+                            <ul class="space-y-1 text-blue-100 text-sm">
+                                <li>• Originalidad en el enfoque cromático</li>
+                                <li>• Coherencia del sistema de color desarrollado</li>
+                                <li>• Efectividad en la comunicación visual</li>
+                                <li>• Viabilidad de aplicación práctica</li>
+                            </ul>
+                        </div>
+                        
+                        <div>
+                            <h4 class="font-semibold mb-3">Research y Validación (20%):</h4>
+                            <ul class="space-y-1 text-blue-100 text-sm">
+                                <li>• Profundidad de la investigación de audiencia</li>
+                                <li>• Análisis competitivo relevante</li>
+                                <li>• Testing con usuarios objetivo</li>
+                                <li>• Iteraciones basadas en feedback</li>
+                            </ul>
+                        </div>
+                        
+                        <div>
+                            <h4 class="font-semibold mb-3">Presentación (15%):</h4>
+                            <ul class="space-y-1 text-blue-100 text-sm">
+                                <li>• Claridad en la comunicación de conceptos</li>
+                                <li>• Calidad de la presentación visual</li>
+                                <li>• Trabajo colaborativo evidenciado</li>
+                                <li>• Manejo profesional del tiempo</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-senati-dark text-white py-8 mt-12">
+        <div class="container mx-auto px-4 text-center">
+            <div class="mb-4">
+                <h3 class="text-lg font-semibold">Módulo: Psicología del Color</h3>
+                <p class="text-blue-200">Carrera: Diseño Gráfico Digital</p>
+            </div>
+            <div class="border-t border-blue-700 pt-4">
+                <p class="text-blue-300">INSTRUCTOR: GUNAR CASTRO IÑIGO - SENATI 2025</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Variables globales para el examen
+        let currentQuestionIndex = 0;
+        let userAnswers = [];
+        let examQuestions = [
+            {
+                question: "¿Cuál es la definición más precisa de la psicología del color?",
+                options: [
+                    "El estudio de colores bonitos para diseño",
+                    "El estudio de cómo los colores afectan las percepciones, emociones y comportamientos humanos",
+                    "La técnica de mezclar colores en pintura",
+                    "La preferencia personal por ciertos colores"
+                ],
+                correct: 1
+            },
+            {
+                question: "¿Cuál de las siguientes es una propiedad fundamental del color?",
+                options: [
+                    "Textura",
+                    "Matiz",
+                    "Peso",
+                    "Sonido"
+                ],
+                correct: 1
+            },
+            {
+                question: "Los colores cálidos incluyen:",
+                options: [
+                    "Azul, verde, violeta",
+                    "Rojo, naranja, amarillo",
+                    "Negro, blanco, gris",
+                    "Solo el rojo"
+                ],
+                correct: 1
+            },
+            {
+                question: "¿Cuál es un efecto fisiológico comprobado del color rojo?",
+                options: [
+                    "Disminuye la presión arterial",
+                    "Reduce el apetito",
+                    "Aumenta el ritmo cardíaco",
+                    "Mejora la concentración"
+                ],
+                correct: 2
+            },
+            {
+                question: "El color azul es más efectivo para comunicar:",
+                options: [
+                    "Urgencia y pasión",
+                    "Confianza y profesionalismo",
+                    "Energía y entusiasmo",
+                    "Creatividad y diversión"
+                ],
+                correct: 1
+            },
+            {
+                question: "¿Qué color puede causar ansiedad si se usa en exceso?",
+                options: [
+                    "Azul",
+                    "Verde",
+                    "Amarillo",
+                    "Gris"
+                ],
+                correct: 2
+            },
+            {
+                question: "En la cultura occidental, el blanco se asocia principalmente con:",
+                options: [
+                    "Luto y tristeza",
+                    "Pureza y limpieza",
+                    "Riqueza y poder",
+                    "Energía y pasión"
+                ],
+                correct: 1
+            },
+            {
+                question: "¿Cuál es la importancia de considerar las diferencias culturales en el uso del color?",
+                options: [
+                    "No es importante, los colores significan lo mismo en todas partes",
+                    "Solo importa en diseños internacionales",
+                    "Los colores pueden tener significados opuestos en diferentes culturas",
+                    "Solo afecta a los colores primarios"
+                ],
+                correct: 2
+            },
+            {
+                question: "Una armonía cromática monocromática utiliza:",
+                options: [
+                    "Colores opuestos en el círculo cromático",
+                    "Tres colores equidistantes",
+                    "Variaciones de un solo color",
+                    "Solo colores primarios"
+                ],
+                correct: 2
+            },
+            {
+                question: "La armonía complementaria se caracteriza por usar:",
+                options: [
+                    "Colores adyacentes en el círculo cromático",
+                    "Colores opuestos en el círculo cromático",
+                    "Solo colores neutros",
+                    "Todos los colores del espectro"
+                ],
+                correct: 1
+            },
+            {
+                question: "¿Por qué McDonald's utiliza rojo y amarillo en su identidad?",
+                options: [
+                    "Son colores económicos de producir",
+                    "El rojo estimula el apetito y el amarillo evoca felicidad",
+                    "Son los colores preferidos del fundador",
+                    "No hay razón específica"
+                ],
+                correct: 1
+            },
+            {
+                question: "El verde es particularmente efectivo para marcas de:",
+                options: [
+                    "Comida rápida",
+                    "Tecnología",
+                    "Productos ecológicos y naturales",
+                    "Moda de lujo"
+                ],
+                correct: 2
+            },
+            {
+                question: "¿Cuál es el ratio de contraste mínimo recomendado (WCAG AA) para texto normal?",
+                options: [
+                    "3:1",
+                    "4.5:1",
+                    "7:1",
+                    "10:1"
+                ],
+                correct: 1
+            },
+            {
+                question: "Al diseñar para personas con daltonismo, es importante:",
+                options: [
+                    "Usar solo colores en escala de grises",
+                    "No usar solo color para transmitir información crítica",
+                    "Usar únicamente colores primarios",
+                    "Evitar todos los colores problemáticos"
+                ],
+                correct: 1
+            },
+            {
+                question: "El violeta/púrpura es históricamente asociado con:",
+                options: [
+                    "Pobreza y humildad",
+                    "Lujo y realeza",
+                    "Simplicidad y minimalismo",
+                    "Velocidad y energía"
+                ],
+                correct: 1
+            },
+            {
+                question: "¿Cuál sería la mejor elección cromática para una app de meditación?",
+                options: [
+                    "Rojo intenso y naranja brillante",
+                    "Azul suave y verde menta",
+                    "Negro y amarillo neón",
+                    "Solo colores primarios"
+                ],
+                correct: 1
+            },
+            {
+                question: "El negro en diseño gráfico es efectivo para comunicar:",
+                options: [
+                    "Alegría y optimismo",
+                    "Elegancia y sofisticación",
+                    "Tranquilidad y paz",
+                    "Diversión y juventud"
+                ],
+                correct: 1
+            },
+            {
+                question: "¿Por qué es importante testear paletas de colores con la audiencia objetivo?",
+                options: [
+                    "Para cumplir requisitos legales",
+                    "Para validar que generen las respuestas emocionales deseadas",
+                    "Para usar más colores",
+                    "No es necesario testear colores"
+                ],
+                correct: 1
+            },
+            {
+                question: "Una marca de productos infantiles debería evitar principalmente:",
+                options: [
+                    "Colores brillantes y vibrantes",
+                    "Colores pasteles",
+                    "Colores oscuros y apagados",
+                    "Colores primarios"
+                ],
+                correct: 2
+            },
+            {
+                question: "¿Cuál es el beneficio principal de comprender la psicología del color en diseño gráfico?",
+                options: [
+                    "Hacer diseños más coloridos",
+                    "Crear comunicación visual más efectiva y dirigida",
+                    "Usar menos colores",
+                    "Seguir las tendencias de moda"
+                ],
+                correct: 1
+            }
+        ];
+
+        // Funciones de navegación
+        function showSection(sectionId) {
+            // Ocultar todas las secciones
+            const sections = document.querySelectorAll('.content-section');
+            sections.forEach(section => section.classList.remove('active'));
+            
+            // Mostrar la sección seleccionada
+            document.getElementById(sectionId).classList.add('active');
+            
+            // Actualizar navegación
+            const navItems = document.querySelectorAll('.nav-item');
+            navItems.forEach(item => item.classList.remove('active'));
+            event.target.classList.add('active');
+            
+            // Scroll to top
+            window.scrollTo(0, 0);
+        }
+
+        // Funciones del examen
+        function startExam() {
+            document.getElementById('exam-instructions').style.display = 'none';
+            document.getElementById('exam-content').style.display = 'block';
+            currentQuestionIndex = 0;
+            userAnswers = new Array(examQuestions.length).fill(-1);
+            showQuestion();
+        }
+
+        function showQuestion() {
+            const question = examQuestions[currentQuestionIndex];
+            const container = document.getElementById('question-container');
+            
+            container.innerHTML = `
+                <div class="bg-gray-50 dark:bg-gray-700/20 p-6 rounded-lg">
+                    <h3 class="text-xl font-semibold text-gray-800 dark:text-gray-200 mb-4">
+                        ${currentQuestionIndex + 1}. ${question.question}
+                    </h3>
+                    <div class="space-y-3">
+                        ${question.options.map((option, index) => `
+                            <label class="flex items-center p-3 rounded border hover:bg-blue-50 dark:hover:bg-blue-900/20 cursor-pointer">
+                                <input type="radio" name="question" value="${index}" 
+                                    ${userAnswers[currentQuestionIndex] === index ? 'checked' : ''}
+                                    onchange="saveAnswer(${index})" 
+                                    class="mr-3 text-senati-blue focus:ring-senati-blue">
+                                <span class="text-gray-700 dark:text-gray-300">${option}</span>
+                            </label>
+                        `).join('')}
+                    </div>
+                </div>
+            `;
+            
+            // Actualizar controles de navegación
+            document.getElementById('current-question').textContent = currentQuestionIndex + 1;
+            document.getElementById('prev-btn').disabled = currentQuestionIndex === 0;
+            
+            if (currentQuestionIndex === examQuestions.length - 1) {
+                document.getElementById('next-btn').style.display = 'none';
+                document.getElementById('submit-btn').style.display = 'inline-block';
+            } else {
+                document.getElementById('next-btn').style.display = 'inline-block';
+                document.getElementById('submit-btn').style.display = 'none';
+            }
+        }
+
+        function saveAnswer(answerIndex) {
+            userAnswers[currentQuestionIndex] = answerIndex;
+        }
+
+        function previousQuestion() {
+            if (currentQuestionIndex > 0) {
+                currentQuestionIndex--;
+                showQuestion();
+            }
+        }
+
+        function nextQuestion() {
+            if (currentQuestionIndex < examQuestions.length - 1) {
+                currentQuestionIndex++;
+                showQuestion();
+            }
+        }
+
+        function submitExam() {
+            // Verificar que todas las preguntas están respondidas
+            const unanswered = userAnswers.findIndex(answer => answer === -1);
+            if (unanswered !== -1) {
+                showCustomAlert(`Por favor responde la pregunta ${unanswered + 1} antes de finalizar el examen.`);
+                return;
+            }
+
+            // Calcular calificación
+            let correctAnswers = 0;
+            userAnswers.forEach((answer, index) => {
+                if (answer === examQuestions[index].correct) {
+                    correctAnswers++;
+                }
+            });
+
+            const score = correctAnswers;
+            const percentage = (score / examQuestions.length) * 100;
+            
+            // Mostrar resultados
+            showResults(score, percentage, correctAnswers);
+        }
+
+        function showResults(score, percentage, correctAnswers) {
+            document.getElementById('exam-content').style.display = 'none';
+            document.getElementById('exam-results').style.display = 'block';
+            
+            const scoreDisplay = document.getElementById('score-display');
+            const scoreMessage = document.getElementById('score-message');
+            const scoreDetails = document.getElementById('score-details');
+            
+            // Determinar color y mensaje basado en la calificación
+            let color, message;
+            if (percentage >= 90) {
+                color = 'text-green-600';
+                message = 'Excelente trabajo. Dominas muy bien los conceptos de psicología del color.';
+            } else if (percentage >= 80) {
+                color = 'text-blue-600';
+                message = 'Buen trabajo. Tienes un sólido entendimiento de la psicología del color.';
+            } else if (percentage >= 70) {
+                color = 'text-yellow-600';
+                message = 'Resultado aceptable. Te recomendamos revisar algunos conceptos.';
+            } else {
+                color = 'text-red-600';
+                message = 'Necesitas estudiar más los conceptos. Te sugerimos revisar el material.';
+            }
+            
+            scoreDisplay.innerHTML = `<span class="${color}">${score}/20</span>`;
+            scoreMessage.innerHTML = `<span class="${color}">${message}</span>`;
+            
+            scoreDetails.innerHTML = `
+                <div class="grid md:grid-cols-2 gap-4 text-left">
+                    <div>
+                        <h4 class="font-semibold text-gray-800 dark:text-gray-200 mb-2">Detalles de la calificación:</h4>
+                        <ul class="space-y-1 text-gray-700 dark:text-gray-300">
+                            <li>Respuestas correctas: ${correctAnswers}</li>
+                            <li>Respuestas incorrectas: ${examQuestions.length - correctAnswers}</li>
+                            <li>Porcentaje: ${percentage.toFixed(1)}%</li>
+                            <li>Calificación: ${score} puntos</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold text-gray-800 dark:text-gray-200 mb-2">Escala de calificación:</h4>
+                        <ul class="space-y-1 text-sm text-gray-600 dark:text-gray-400">
+                            <li>18-20 puntos: Excelente</li>
+                            <li>16-17 puntos: Bueno</li>
+                            <li>14-15 puntos: Aceptable</li>
+                            <li>0-13 puntos: Necesita mejorar</li>
+                        </ul>
+                    </div>
+                </div>
+            `;
+        }
+
+        function resetExam() {
+            document.getElementById('exam-results').style.display = 'none';
+            document.getElementById('exam-instructions').style.display = 'block';
+            currentQuestionIndex = 0;
+            userAnswers = [];
+        }
+
+        // Función para mostrar alertas personalizadas (reemplazo de alert())
+        function showCustomAlert(message) {
+            const modal = document.createElement('div');
+            modal.className = 'fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50';
+            modal.innerHTML = `
+                <div class="bg-white dark:bg-gray-800 p-6 rounded-lg shadow-lg max-w-sm w-full mx-4">
+                    <p class="text-gray-700 dark:text-gray-300 mb-4">${message}</p>
+                    <div class="flex justify-end">
+                        <button onclick="this.closest('.fixed').remove()" 
+                                class="px-4 py-2 bg-senati-blue text-white hover:bg-senati-dark rounded">
+                            Entendido
+                        </button>
+                    </div>
+                </div>
+            `;
+            document.body.appendChild(modal);
+        }
+
+        // Inicialización
+        document.addEventListener('DOMContentLoaded', function() {
+            // Configurar navegación inicial
+            showSection('inicio');
+        });
+    </script>
+</body>
+</html>
